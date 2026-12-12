@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 {
   programs.steam = {
     enable = true;
@@ -21,5 +21,6 @@
   environment.systemPackages = with pkgs; [
     protontricks
     gamescope
+    (import inputs.creamlinux-installer { inherit pkgs; })
   ];
 }

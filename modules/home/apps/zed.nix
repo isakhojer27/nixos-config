@@ -10,6 +10,7 @@
       "git-firefly"
       "jsonnet"
       "jsonl"
+      "latex"
     ];
 
     userSettings = {
@@ -29,6 +30,25 @@
         nil = {
           binary.path_lookup = true;
         };
+
+        texlab = {
+          settings.texlab = {
+            build = {
+              onSave = true;
+              forwardSearchAfter = true;
+            };
+            forwardSearch = {
+              executable = "zathura";
+              args = [
+                "--synctex-forward"
+                "%l:1:%f"
+                "-x"
+                "zeditor %%{input}:%%{line}"
+                "%p"
+              ];
+            };
+          };
+        };
       };
     };
   };
@@ -46,8 +66,21 @@
     ];
   };
 
+  programs.zathura.enable = true;
+
   home.packages = [
     pkgs.nixd
     pkgs.nil
+    pkgs.texlab
+    (pkgs.texliveMedium.withPackages (ps: with ps; [
+      preprint
+      titlesec
+      enumitem
+      fancyhdr
+      marvosym
+      lm
+      babel-swedish
+      hyphen-swedish
+    ]))
   ];
 }
