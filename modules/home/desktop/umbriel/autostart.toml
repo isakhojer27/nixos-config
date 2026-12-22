@@ -1,0 +1,3 @@
+# xwayland-satellite behövs inte, Umbriel har inbyggt stöd för Xwayland.
+[general]
+autostart = ["noctalia"]

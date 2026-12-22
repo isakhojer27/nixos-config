@@ -156,6 +156,19 @@
     },
     "nixpkgs_5": {
       "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs_6": {
+      "locked": {
         "lastModified": 1796087880,
         "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
@@ -199,6 +212,7 @@
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",
         "silentSDDM": "silentSDDM",
+        "umbriel": "umbriel",
         "zed-extensions": "zed-extensions",
         "zen-browser": "zen-browser"
       }
@@ -244,9 +258,50 @@
         "type": "github"
       }
     },
-    "zed-extensions": {
+    "umbriel": {
       "inputs": {
         "nixpkgs": "nixpkgs_5",
+        "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
+      },
+      "locked": {
+        "lastModified": 1797969800,
+        "narHash": "sha256-2LG//T4mRW2efsh1j3JtGaGwL4vvJE7pEy/DersrAg8=",
+        "owner": "noctalia-dev",
+        "repo": "umbriel",
+        "rev": "3083c0b02b5bae046ba4112cd1e453ab8b9db736",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "ref": "cachix",
+        "repo": "umbriel",
+        "type": "github"
+      }
+    },
+    "xdg-desktop-portal-umbriel": {
+      "inputs": {
+        "nixpkgs": [
+          "umbriel",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797738560,
+        "narHash": "sha256-No55tskmFlcSl8kzAyqHS6KaZa30nCDgbawD/Co8bkA=",
+        "owner": "noctalia-dev",
+        "repo": "xdg-desktop-portal-umbriel",
+        "rev": "7a6ff1cb916bba0e6ef6cba78b21b13e43986a27",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "xdg-desktop-portal-umbriel",
+        "type": "github"
+      }
+    },
+    "zed-extensions": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_6",
         "rust-overlay": "rust-overlay"
       },
       "locked": {

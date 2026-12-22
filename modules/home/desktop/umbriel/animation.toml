@@ -1,0 +1,21 @@
+# Samma fjädrar som i niri/animation.kdl: "spring:<dämpning>,<styvhet>"
+
+[animation.workspaces]
+curve = "spring:1,1000"
+
+[animation.windows_in]
+duration_ms = 200
+curve = "0.5,1.0,0.89,1.0" # ease-out-quad
+
+[animation.windows_out]
+duration_ms = 200
+curve = "0.33,1.0,0.68,1.0" # ease-out-cubic
+
+[animation.windows_move]
+curve = "spring:1,800"
+
+[animation.windows_resize]
+curve = "spring:1,1000"
+
+[animation.overview]
+curve = "spring:1,900"

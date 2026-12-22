@@ -1,0 +1,19 @@
+[general]
+show_cheatsheet = false
+# Låter Noctalia och notiser aktivera fönster.
+focus_on_activate = true
+
+[appearance]
+prefer_no_csd = true
+
+# Bara till urklipp, som screenshot-path null i niri.
+[screenshot]
+save_to_file = false
+copy_to_clipboard = true
+
+# XDG_CURRENT_DESKTOP och XDG_SESSION_TYPE sätter Umbriel själv.
+[environment]
+ELECTRON_OZONE_PLATFORM_HINT = "auto"
+QT_QPA_PLATFORM = "wayland"
+QT_QPA_PLATFORMTHEME = "qt6ct"
+QT_WAYLAND_DISABLE_WINDOWDECORATION = "1"

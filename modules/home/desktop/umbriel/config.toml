@@ -1,0 +1,16 @@
+[include]
+files = [
+  "animation.toml",
+  "autostart.toml",
+  "keybinds.toml",
+  "input.toml",
+  "display.toml",
+  "layout.toml",
+  "rules.toml",
+  "misc.toml",
+]
+
+# Färgerna, skrivs av Noctalias umbriel-mall. Raden måste se ut exakt så här,
+# annars försöker Noctalia ändra den här filen, som är skrivskyddad.
+[include.optional]
+files = ["noctalia.toml"]

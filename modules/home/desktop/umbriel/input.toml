@@ -1,0 +1,27 @@
+[input.keyboard]
+layout = "se"
+numlock_toggle = true
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+
+[input.mouse]
+accel_profile = "flat"
+sensitivity = 0.0
+
+[input.focus]
+follows_mouse = "sloppy"
+
+[input.cursor]
+theme = "Adwaita"
+size = 24
+
+[workspaces]
+back_and_forth = true
+
+# niri har det här hörnet påslaget som standard.
+[hot_corners.top_left]
+enabled = true
+delay_ms = 0
+action = "overview-open"

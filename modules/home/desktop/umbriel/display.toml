@@ -1,0 +1,4 @@
+# Kör `umbriel outputs` för att se namn och lägen.
+[output.DP-1]
+mode = "1920x1080@165.003"
+vrr = "always"

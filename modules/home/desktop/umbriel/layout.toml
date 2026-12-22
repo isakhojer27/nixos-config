@@ -1,0 +1,24 @@
+[layout]
+mode = "scrolling"
+gap = 16
+extent_presets = [0.25, 0.5, 1.0]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_focused = "never"
+center_underfull_strip = false
+
+[appearance]
+border_width = 0
+corner_radius = 20
+
+[appearance.shadow]
+enabled = false
+
+[appearance.blur]
+passes = 2
+radius = 3
+noise = 0.02
+brightness = 1.0
+contrast = 1.0
+saturation = 1.1

@@ -9,6 +9,9 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
     };
+    umbriel = {
+      url = "github:noctalia-dev/umbriel/cachix";
+    };
     zen-browser = {
       url = "github:youwen5/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
