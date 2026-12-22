@@ -10,8 +10,10 @@ default_focused = false
 
 # Brawlhalla: tearing för lägre fördröjning. Kräver fullskärm.
 # Kontrollera med `umbriel tearing` medan spelet är igång.
+# Med PROTON_ENABLE_WAYLAND heter fönstret brawlhalla.exe i Valves Proton
+# och steam_app_291550 i GE-Proton. Reglerna gäller inte inuti gamescope.
 [[window_rule]]
-match.app_id = "^steam_app_291550$"
+match.app_id = ["^steam_app_291550$", "^brawlhalla[.]exe$"]
 tearing = true
 background_render = true # Fortsätt rita på en dold arbetsyta
 
