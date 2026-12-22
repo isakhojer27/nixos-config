@@ -13,6 +13,12 @@ default_focused = false
 [[window_rule]]
 match.app_id = "^steam_app_291550$"
 tearing = true
+background_render = true # Fortsätt rita på en dold arbetsyta
+
+# Zen heter olika beroende på version (zen, zen-beta, zen-twilight).
+[[window_rule]]
+match.app_id = "^zen(-.*)?$"
+background_render = true
 
 [[window_rule]]
 match.app_id = "firefox"
