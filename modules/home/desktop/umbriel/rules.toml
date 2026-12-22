@@ -8,6 +8,12 @@ match.title = '^notificationtoasts_\d+_desktop$'
 default_position = { x = 10, y = 10, anchor = "bottom_right" }
 default_focused = false
 
+# Brawlhalla: tearing för lägre fördröjning. Kräver fullskärm.
+# Kontrollera med `umbriel tearing` medan spelet är igång.
+[[window_rule]]
+match.app_id = "^steam_app_291550$"
+tearing = true
+
 [[window_rule]]
 match.app_id = "firefox"
 blur = true

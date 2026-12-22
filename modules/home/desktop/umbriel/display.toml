@@ -2,3 +2,4 @@
 [output.DP-1]
 mode = "1920x1080@165.003"
 vrr = "always"
+tearing = true # Tillåter bara tearing, spelen väljs i rules.toml
